@@ -1,0 +1,39 @@
+<!-- @format -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!--This is the title shown on the browser tab-->
+  <title>Book Catalogue</title>
+  <!--this is the link to the external CSS file for styles-->
+</head>
+
+<body>
+  <!--Main Heading-->
+  <h1>Add a Book</h1>
+  <!--This would be the input detail for each book -->
+  <input type="text" id="title" placeholder="Book Title" required />
+  <input type="text" id="author" placeholder="Author" required />
+  <input type="text" id="genre" placeholder="Genre" required />
+  <input type="text" id="review" placeholder="Review" required />
+
+  <!--this would be the button to add a book-->
+  <button onclick="addBook()">Add Book</button>
+
+  <br />
+  <!--This is the link that should take user to the second page to view the stored books-->
+  <a href="bookList.html">Go to Book List</a>
+
+  <!--this is the link to the javaScript file that will handle the session storage and the logic-->
+  <script src="session.js"></script>
+</body>
+
+</html>
+
+<!--Reference: https://www.youtube.com/watch?v=r4MLHHLctKw
+Reference: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes#Class_declaration
+Reference: https://stackoverflow.com/questions/13200152/why-is-it-said-that-http-is-a-stateless-protocol
+Reference: https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview#http_is_stateless_but_not_sessionless -->

@@ -1,0 +1,62 @@
+/** @format */
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: darkgray;
+  text-align: left;
+}
+
+p {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 100px;
+  color: brown;
+  padding: 10px;
+  margin: 30px;
+}
+
+h2 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 50px;
+  color: brown;
+  padding: 10px;
+  margin: 20px;
+}
+
+p {
+  color: burlywood;
+}
+
+#par1 {
+  font-style: italic;
+  font-weight: bold;
+  padding: 10px;
+  margin: 20px;
+}
+
+#par2 {
+  padding: 10px;
+  margin: 20px;
+}
+
+#par3 {
+  padding: 10px;
+  margin: 20px;
+}
+
+a {
+  color: blueviolet;
+  text-decoration: underline;
+}
+
+/*Reference:https://www.digitalocean.com/community/tutorials/how-to-style-text-elements-with-font-size-and-color-in-css
+Reference:https://www.google.com/search?q=Apply+a+different+font+family+(e.g.%2C+Arial%2C+Verdana%2C+or+Times+New+Roman)
+Reference:https://www.geeksforgeeks.org/how-to-change-link-color-in-css/
+Reference:https://www.google.com/search?q=how+do+you+add+comments+in+a+style.css+file&rlz=1C1PNRB_enZA1145ZA1146&oq
+Reference:https://www.google.com/search?q=Apply+a+different+text+color+for+the+%3Cp%3E+&sca_esv=f6bc877b3d7fa12d&rlz
+Reference:https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Grids#A_CSS_Grid_grid_framework
+reference:https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics
+Reference:https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_multicol_layout*/

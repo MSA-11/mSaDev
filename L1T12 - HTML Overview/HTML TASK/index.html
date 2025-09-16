@@ -1,0 +1,119 @@
+<!-- @format -->
+
+<!DOCTYPE html>
+<!-- DOCTYPE indicates to the browser which version of html to use -->
+<html lang="en">
+  <head>
+    <!-- Metadata contained here -->
+    <meta charset="UTF-8" />
+    <!-- page title thats shown in browser -->
+    <title>Web Page of MSA</title>
+    <!-- Open a browser and note how this is the name of the tab! -->
+  </head>
+
+  <body>
+    <!-- This is where the content of the webpage is kept - between the body tags -->
+    <h1>Mogamat Shamiel Abrahams</h1>
+    <p>
+      I am a highly skilled professional with extensive experience in systems
+      testing, business analysis, and customer service, backed by an ISTQB
+      certification in software testing and an FTI Certificate in Business
+      Analysis. Over the past 15 years, I have gained valuable expertise in
+      managerial, sales, commerce, and administrative roles within the Life
+      Insurance and Investment industry. My career has involved testing various
+      applications, analyzing business processes, and providing innovative
+      solutions to complex challenges in high-pressure environments.
+    </p>
+
+    <p>
+      Following my retrenchment in October last year, I have embraced a new
+      direction by pursuing studies in Web Development and Software Engineering.
+      This transition has allowed me to expand my technical skill set and refine
+      my ability to design, build, and maintain modern web applications. With a
+      strong background in systems testing and business analysis, I am
+      leveraging my experience to develop a deeper understanding of software
+      development, ensuring I remain adaptable and forward-thinking in the
+      evolving tech landscape.
+    </p>
+
+    <p>
+      My passion for delivering exceptional customer service has been recognized
+      through multiple accolades, including the Old Mutual Platinum Award and
+      the Old Mutual Customer Obsession Award in 2021 and 2022. My ability to
+      communicate effectively, analyze problems, and implement strategic
+      solutions has positioned me as a versatile professional. As I progress in
+      my web development studies, I am eager to contribute my technical
+      expertise and problem-solving skills to dynamic projects and innovative
+      teams.
+    </p>
+
+    <!-- em stands for emphasis and the text in the element italics -->
+    <!-- listing skills and competencies -->
+
+    <h2>
+      <b><em>Skills an Competencies</em></b>
+    </h2>
+
+    <!-- Combined unordered and ordered lists by nesting them as shown below-->
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>Problem-solving</li>
+      <li>Team Collaboration</li>
+      <li>Business Analysis</li>
+      <li>Team Management</li>
+    </ul>
+
+    <h2>Contact Details</h2>
+    <b>E-mail:</b>
+    <p>sabrahams12@gmail.com</p>
+    <b>Cell:</b>
+    <p>084 766 3716</p>
+
+    <!-- Above the <b> element is nested within the <a> element this would be to add a link. -->
+    <b>Linkedin: </b>
+    <p>href=<a>www.linkedin.com/in/m-shamiel-a-751a7578</a></p>
+
+    <!-- Search form using GET: allows you to search for a document-->
+    <h2>Search My CV</h2>
+    <!--Form that needs data using the GET method-->
+    <form method="get" action="searchresults.html">
+      <!--input box for key words-->
+      <input type="text" /><br />
+      <label>First Name:</label>
+      <input type="text" /><br />
+      <label>Surname:</label>
+      <input type="text" /><br />
+      <label>Gender:</label> <br />
+      <select>
+        <option value="male">Male</option>
+        <option value="female">Female</option></select
+      ><br />
+      <label>Age:</label><br />
+      <input type="text" /><br />
+      <input type="submit" value="Search" />
+    </form>
+
+    <h2>Contact Me</h2>
+    <!--Form that sends data using the POST method-->
+    <form method="post" action="submit_form.php ">
+      <!--Name input input field-->
+      <label>First Name:</label>
+      <input type="text" id="name" name="name" required /><br />
+      <!--Email input input field-->
+      <label>E-mail:</label>
+      <input type="email" id="email" name="email" /><br />
+      <!--message input field-->
+      <label>Message:</label>
+      <textarea id="message" name="message"></textarea><br /><br />
+
+      <!--submit button for sending the message-->
+      <input type="submit" value="Submit" />
+    </form>
+  </body>
+</html>
+
+<!--Reference:https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/search -->
+<!--Reference:https://www.w3schools.com/html/html_form_input_types.asp-->
+<!--Reference:https://www.w3schools.com/html/html_forms_attributes.asp-->
+<!--Reference:https://www.google.com/search?q=HTML+example+of+Post+html+code+for+contact+details&rlz=1C1PNRB_enZA1145ZA1146&oq=HTML+-->
+<!--Reference:https://html.spec.whatwg.org/multipage/forms.html#the-form-element -->

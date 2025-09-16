@@ -1,0 +1,34 @@
+<!-- @format -->
+
+<!--This will display the book list of the saved books which is stored 
+using sessionStorage.-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!--This is the title shown on the browser tab-->
+  <title>Book List</title>
+  <!--This would be the link to the shared CSS for the styling of the page -->
+  <link href="style.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!--This would be the main page heading-->
+  <h1>My book list</h1>
+  <!--this is the unordered list to show each book that had been saved-->
+  <ul id="bookList"></ul>
+  <!--This is the link that should take user to the second page to view the stored books-->
+  <a href="bookForm.html">Go to Book List</a>
+  <!--this is the link to the javaScript file that will handle the session storage and the logic for the saved, deleted and edited-->
+  <script src="session.js"></script>
+  <!--display the books when the page loads-->
+  <script>
+    //this would run the function from the session.js
+    displayBooks();
+  </script>
+</body>
+
+</html>

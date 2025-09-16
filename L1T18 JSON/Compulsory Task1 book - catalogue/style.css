@@ -1,0 +1,68 @@
+/** @format */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f7f7f7;
+  padding: 20px;
+  text-align: center;
+}
+
+/*Header title, page heading*/
+h1 {
+  margin-bottom: 20px;
+  color: purple;
+}
+
+/*labels above the input fields*/
+label {
+  display: block;
+  margin-top: 15px;
+}
+
+/*Inputs and the textarea fields*/
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ddd;
+  font-size: small;
+}
+
+/*Buttons: Save, Clear, Delete*/
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: goldenrod;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/*button.delete*/
+button.delete {
+  background-color: red;
+}
+
+/*making the underline from links blue*/
+a {
+  text-decoration: none;
+  color: blue;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+/*unordered list where the books are saved and shown*/
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+/*Each saved book shown as a list item*/
+li {
+  background-color: white;
+  border: 1px solid grey;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
